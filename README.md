@@ -8,7 +8,7 @@ Personal collection of reusable, battle-tested **Agent Skills** for Claude Code,
 
 | Skill | Category | What It Does | Companion Write-up |
 |---|---|---|---|
-| [`ai-song-parody-mv`](./skills/ai-song-parody-mv/SKILL.md) | Audio / Music / Video | Preserve an original song's exact melody & studio backing track, rewrite lyrics (Mandarin + English), sing cleanly with your own voice timbre without recording yourself singing (`HTDemucs` + `ROSVOT` + `SoulX-Singer` + `Seed-VC` 44.1kHz + vocal-pocket mix + slanted calligraphy MV). | [中文实战](https://signal.aihes.dev/articles/ai-parody-song-mv-soulx-seedvc/) · [English Deep Dive](https://signal.aihes.dev/en/articles/ai-parody-song-mv-soulx-seedvc/) |
+| [`ai-song-parody-mv`](./skills/ai-song-parody-mv/SKILL.md) | Audio / Music / Video | Preserve an original song's exact melody & studio backing track, rewrite lyrics (Mandarin + English, from pop-rap to high-vibrato classical ballads) or do fast-path original-lyrics voice covers with your own timbre (`HTDemucs` + `ROSVOT` + `SoulX-Singer` + `Seed-VC` 44.1kHz + vocal-pocket mix), and package into a photorealistic real-motion Image-to-Video MV with high-contrast slanted calligraphy subtitles. | [中文实战](https://signal.aihes.dev/articles/ai-parody-song-mv-soulx-seedvc/) · [English Deep Dive](https://signal.aihes.dev/en/articles/ai-parody-song-mv-soulx-seedvc/) |
 
 ## Quick Install
 
