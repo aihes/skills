@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.mov
+*.ckpt
+*.pt
+*.safetensors
+.env
+*.env

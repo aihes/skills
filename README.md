@@ -1,0 +1,66 @@
+# aihes/skills
+
+Personal collection of reusable, battle-tested **Agent Skills** for Claude Code, Codex, Antigravity, Cursor, and any agent supporting the open `SKILL.md` standard.
+
+> Every skill in this repository is distilled from real production workflows—complete with working scripts, verified parameter defaults, and hard-won failure modes so agents skip trial-and-error.
+
+## Available Skills
+
+| Skill | Category | What It Does | Companion Write-up |
+|---|---|---|---|
+| [`ai-song-parody-mv`](./skills/ai-song-parody-mv/SKILL.md) | Audio / Music / Video | Preserve an original song's exact melody & studio backing track, rewrite lyrics (Mandarin + English), sing cleanly with your own voice timbre without recording yourself singing (`HTDemucs` + `ROSVOT` + `SoulX-Singer` + `Seed-VC` 44.1kHz + vocal-pocket mix + slanted calligraphy MV). | [中文实战](https://signal.aihes.dev/articles/ai-parody-song-mv-soulx-seedvc/) · [English Deep Dive](https://signal.aihes.dev/en/articles/ai-parody-song-mv-soulx-seedvc/) |
+
+## Quick Install
+
+### Option 1: One-line install with Skills CLI (recommended)
+
+```bash
+npx skills add aihes/skills
+```
+
+Install a single skill:
+
+```bash
+npx skills add aihes/skills --skill ai-song-parody-mv
+```
+
+### Option 2: Clone and symlink locally
+
+```bash
+git clone https://github.com/aihes/skills.git
+cd skills
+./install.sh
+```
+
+By default, `./install.sh` symlinks every folder under `skills/` into `~/.agents/skills/`. Use flags to customize:
+
+```bash
+./install.sh --dry-run                          # Preview symlinks without modifying disk
+./install.sh --skill ai-song-parody-mv          # Install only one skill
+./install.sh --target ~/.claude/skills          # Install into Claude Code's skill directory
+./install.sh --target ~/.codex/skills           # Install into Codex's skill directory
+```
+
+## Repository Layout
+
+```text
+aihes/skills/
+├── README.md
+├── LICENSE
+├── install.sh
+└── skills/
+    └── <skill-name>/
+        ├── SKILL.md          # Trigger metadata + lean procedural workflow
+        ├── scripts/          # Deterministic, parameterized helper scripts
+        └── references/       # Deep setup guides, pitfall tables, schemas
+```
+
+## Conventions for Adding New Skills
+
+1. Place each skill under `skills/<kebab-case-name>/` with a required `SKILL.md` (`name` + `description` YAML frontmatter).
+2. Keep `SKILL.md` concise and procedural; move verbose setup instructions and benchmark tables into `references/`.
+3. Never commit secrets, personal file paths, or large binary weights/media files to this repository.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
