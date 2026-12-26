@@ -9,6 +9,7 @@ Personal collection of reusable, battle-tested **Agent Skills** for Claude Code,
 | Skill | Category | What It Does | Companion Write-up |
 |---|---|---|---|
 | [`ai-song-parody-mv`](./skills/ai-song-parody-mv/SKILL.md) | Audio / Music / Video | Preserve an original song's exact melody & studio backing track, rewrite lyrics (Mandarin + English, from pop-rap to high-vibrato classical ballads) or do fast-path original-lyrics voice covers with your own timbre (`HTDemucs` + `ROSVOT` + `SoulX-Singer` + `Seed-VC` 44.1kHz + vocal-pocket mix), and package into a photorealistic real-motion Image-to-Video MV with high-contrast slanted calligraphy subtitles. | [中文实战](https://signal.aihes.dev/articles/ai-parody-song-mv-soulx-seedvc/) · [English Deep Dive](https://signal.aihes.dev/en/articles/ai-parody-song-mv-soulx-seedvc/) |
+| [`miaoshou-erp`](./skills/miaoshou-erp/SKILL.md) | E-Commerce / ERP | Zero-dependency Python 3 CLI wrapping Miaoshou ERP's official Streamable HTTP MCP gateway (`https://j.erp.91miaoshou.com/mcp`) with no MCP server setup required—covers all 56 tool groups, read-only shortcuts for Ozon shops/packages/profit/sales/collect-box, 1688 resell accounts, purchase records & warehouses, automatic secret redaction, and a fail-safe `--confirm-write` guardrail for all write/shipping/waybill/purchasing/publishing calls. | [56-Group Catalog](./skills/miaoshou-erp/references/tool-groups.md) |
 
 ## Quick Install
 
